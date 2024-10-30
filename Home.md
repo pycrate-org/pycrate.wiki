@@ -22,3 +22,10 @@ Some external resources related to pycrate can be found online too:
 - a project to run an [OMA SUPL server](https://github.com/qypluobo/supl-server)
 - the [Mobile Sentinel](https://github.com/RUB-SysSec/mobile_sentinel) project from RUB to analyze over-the-air signalling within Qualcomm-based handsets
 - a [fork of the 4G UE](https://gitea.osmocom.org/fixeria/srsRAN) implementation from the srsRAN project to support the external NAS stack, implemented by Vadim Yanitskiy
+- a 5GC [LMF](https://github.com/LucaPetrucci/LMF) implemented in Python relying on Pycrate ASN.1 modules for the LPP and NRPP positioning protocols 
+- an example [O-RAN xAPP](https://github.com/alexandre-huff/hw-python-xapp) developed with Python and relying on pycrate-generated modules for the ASN.1 protocols E2AP and E2SM-KPM
+- a 5G Core Network [traffic generator](https://github.com/tariromukute/CoreNetworkTrafficGenerator) relying on pycrate for the NGAP and NAS protocols
+- an [ASN.1 playground](https://amenitypj.in/asn1Play) focused on eSIM GSMA SGP.22 and eUICC profile packages, and relying on pycrate for the ASN.1 modules
+- an example [V2X library](https://github.com/michigan-traffic-lab/pyV2XLib) in which pycrate is used to support J2735 and J3224 ASN.1 modules 
+- an integration of pycrate ASN.1 module for ETSI ITS on top of custom [Scapy modules](https://github.com/Boslx/scapy-etsi-its) for C-ITS
+- a tiny [ASN.1 fuzzer](https://github.com/Boslx/pycrate-asn1-fuzzer) relying on the pycrate's ASN.1 runtime
