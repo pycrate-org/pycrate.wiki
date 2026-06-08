@@ -13,8 +13,8 @@ Have a look at the following topics:
 Some external resources related to pycrate can be found online too:
 - a short presentation of the project during the [SSTIC 2018 conference](https://www.sstic.org/2018/presentation/pycrate/) (in french)
 - a presentation of the library by Vadim Yanitskiy during the [osmodevcall on the 2021/05/28](https://people.osmocom.org/tnt/osmodevcall/osmodevcall-20210528-fixeria-pycrate_vp9.webm)
-- a description by P1 Security of the [quirks related to the TCAP-MAP protocol](https://www.p1sec.com/blog/working-with-tcap-map-the-efficient-way-with-pycrate), and how pycrate can handle it;
-   unfortunately, the blog post layout seems broken
+- a description by P1 Security of the [quirks related to the TCAP-MAP protocol](https://web.archive.org/web/20220928185514/https://labs.p1sec.com/2019/11/12/working-with-tcap-map-the-efficient-way-with-pycrate/), and how pycrate can handle it;
+   unfortunately, the original blog post had been deleted but hopefully the Internet archive has it available
 - two extremely detailed reports in which the Taszk team explains how to use pycrate's CSN.1 runtime to trigger buggy CSN.1 implementations in [Huawei Kirin](https://i.blackhat.com/USA21/Wednesday-Handouts/US-21-Komaromy-How-To-Tame-Your-Unicorn-wp.pdf) baseband 
    in 2021 and [Mediatek Helio](https://labs.taszk.io/articles/post/mtk_baseband_csn1_exploitation/) baseband in 2022
 - a project from Fabricio Ferraz on [emulating an eNB toward a 4G core network](https://fabricioapps.blogspot.com/2020/07/mme-part-i-enb-emulator.html), relying on pycrate for handling the S1AP protocol
